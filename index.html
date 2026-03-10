@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Guía de IA para Inmobiliarias que Venden Más</title>
+  <meta name="description" content="Descarga gratis la guía de IA para inmobiliarias en España. Recupera +140K€ al mes y libera +100 horas a la semana con inteligencia artificial a medida.">
+  <meta property="og:title" content="Guía Gratis: IA para Inmobiliarias que Venden Más">
+  <meta property="og:description" content="El sistema exacto para recuperar +140K€/mes, liberar +100h/semana y generar +50 leads nuevos con IA. Para inmobiliarias en España.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agentpilot.cloud">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #FAF8F5;
+      --bg-alt: #F3F0EB;
+      --bg-card: #EDEAE4;
+      --gold: #FDC700;
+      --gold-dark: #EBB100;
+      --gold-dim: rgba(253, 199, 0, 0.1);
+      --gold-border: rgba(253, 199, 0, 0.25);
+      --white: #1a1a1a;
+      --gray-100: #2a2a2a;
+      --gray-200: #3a3a3a;
+      --gray-300: #5a5a5a;
+      --gray-400: #7a7a7a;
+      --gray-500: #b0b0b0;
+      --border: rgba(0,0,0,0.06);
+      --radius-pill: 60px;
+      --radius: 14px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #FAF8F5 0%, #F5F2ED 50%, #F0EDE6 100%);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; height: auto; display: block; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    h1, h2, h3 { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; }
+
+    /* Animations */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* === TOPBAR (sticky gold bar) === */
+    .topbar { position: sticky; top: 0; z-index: 100; background: var(--gold); text-align: center; padding: 12px 16px; font-size: 14px; font-weight: 600; color: #000; letter-spacing: 0.3px; cursor: pointer; transition: filter 0.2s; }
+    .topbar:hover { filter: brightness(1.05); }
+    .topbar strong { font-weight: 800; }
+
+    /* === HERO === */
+    .hero { padding: 36px 0 40px; position: relative; overflow: hidden; min-height: auto; display: flex; align-items: center; }
+    .hero::before { content:''; position: absolute; top: -200px; left: 50%; transform: translateX(-50%); width: 1000px; height: 1000px; background: radial-gradient(circle, rgba(253,199,0,0.06) 0%, rgba(253,199,0,0.02) 40%, transparent 70%); pointer-events: none; }
+    .hero .container { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 30px; align-items: center; position: relative; z-index: 2; }
+    .hero-text { max-width: 560px; }
+    .hero-tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 14px; padding: 5px 16px; border: 1px solid var(--gold-border); border-radius: var(--radius-pill); background: var(--gold-dim); }
+    .hero h1 { font-size: clamp(32px, 4vw, 52px); font-weight: 900; line-height: 1.05; text-transform: uppercase; margin-bottom: 6px; }
+    .hero-subtitle { font-size: clamp(16px, 2vw, 24px); font-weight: 700; color: var(--gray-300); margin-bottom: 14px; font-family: 'Outfit', sans-serif; }
+    .hero h1 .gold { color: var(--gold); }
+    .hero-sub { font-size: 15px; color: var(--gray-300); margin-bottom: 18px; line-height: 1.6; font-weight: 400; }
+    .hero-sub strong { color: var(--gray-200); font-weight: 600; }
+    .pain-list { margin-bottom: 18px; }
+    .pain-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; font-size: 13px; color: var(--gray-200); line-height: 1.4; font-weight: 400; }
+    .pain-check { flex-shrink: 0; width: 20px; height: 20px; color: var(--gold); font-size: 13px; display: flex; align-items: center; justify-content: center; margin-top: 1px; }
+
+    /* CTA */
+    .cta { display: inline-flex; flex-direction: column; align-items: center; background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: #000; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: 15px; padding: 14px 40px; border-radius: var(--radius-pill); text-transform: uppercase; letter-spacing: 0.8px; cursor: pointer; border: none; transition: transform 0.25s, box-shadow 0.25s; box-shadow: 0 4px 24px rgba(253,199,0,0.2); text-align: center; }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 8px 36px rgba(253,199,0,0.35); }
+    .cta-sub { font-size: 11px; font-weight: 500; opacity: 0.6; margin-top: 4px; text-transform: none; letter-spacing: 0; font-family: 'Inter', sans-serif; }
+    .trust { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--gray-400); margin-top: 8px; font-weight: 400; }
+
+    /* ============================================
+       3D BOOK — DRAMATIC WITH ENERGY EFFECTS
+       ============================================ */
+    .book-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px 0;
+    }
+    /* Intense golden energy burst behind book */
+    .book-wrapper::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(253,199,0,0.25) 0%, rgba(253,199,0,0.12) 25%, rgba(253,199,0,0.04) 45%, transparent 65%);
+      pointer-events: none;
+      z-index: 0;
+      animation: glow-pulse 3s ease-in-out infinite;
+    }
+    @keyframes glow-pulse {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+      50% { transform: translate(-50%, -50%) scale(1.08); opacity: 0.8; }
+    }
+    /* Outer golden halo */
+    .book-wrapper::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 900px; height: 900px;
+      background: radial-gradient(circle, rgba(253,199,0,0.08) 0%, rgba(253,199,0,0.03) 35%, transparent 55%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    /* Energy rays container */
+    .energy-rays {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 700px; height: 700px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .energy-ray {
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 3px;
+      height: 300px;
+      background: linear-gradient(to top, transparent, rgba(253,199,0,0.5), rgba(253,199,0,0.2), transparent);
+      transform-origin: bottom center;
+      animation: ray-pulse 3s ease-in-out infinite;
+    }
+    .energy-ray:nth-child(1) { transform: rotate(0deg) translateY(-50%); animation-delay: 0s; }
+    .energy-ray:nth-child(2) { transform: rotate(45deg) translateY(-50%); animation-delay: 0.4s; height: 180px; }
+    .energy-ray:nth-child(3) { transform: rotate(90deg) translateY(-50%); animation-delay: 0.8s; }
+    .energy-ray:nth-child(4) { transform: rotate(135deg) translateY(-50%); animation-delay: 1.2s; height: 160px; }
+    .energy-ray:nth-child(5) { transform: rotate(180deg) translateY(-50%); animation-delay: 0.2s; }
+    .energy-ray:nth-child(6) { transform: rotate(225deg) translateY(-50%); animation-delay: 0.6s; height: 170px; }
+    .energy-ray:nth-child(7) { transform: rotate(270deg) translateY(-50%); animation-delay: 1s; }
+    .energy-ray:nth-child(8) { transform: rotate(315deg) translateY(-50%); animation-delay: 1.4s; height: 150px; }
+    @keyframes ray-pulse {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 0.8; }
+    }
+    /* Lightning bolt accents */
+    .lightning {
+      position: absolute;
+      z-index: 0;
+      opacity: 0;
+      animation: lightning-flash 4s ease-in-out infinite;
+    }
+    .lightning svg { filter: drop-shadow(0 0 12px rgba(253,199,0,0.8)) drop-shadow(0 0 24px rgba(253,199,0,0.4)); }
+    .lightning:nth-child(1) { top: -5%; right: -15%; animation-delay: 0s; }
+    .lightning:nth-child(2) { bottom: 5%; left: -12%; animation-delay: 2s; transform: scaleX(-1); }
+    .lightning:nth-child(3) { top: 30%; right: -18%; animation-delay: 1s; transform: rotate(15deg); }
+    .lightning:nth-child(4) { bottom: 25%; left: -15%; animation-delay: 3s; transform: scaleX(-1) rotate(-10deg); }
+    @keyframes lightning-flash {
+      0%, 85%, 100% { opacity: 0; }
+      88%, 92% { opacity: 0.8; }
+      90% { opacity: 1; }
+    }
+    .book-3d {
+      position: relative;
+      perspective: 1400px;
+      z-index: 1;
+    }
+    /* Hero book */
+    .hero .book-3d .book {
+      width: 320px;
+      height: 430px;
+    }
+    .book-3d .book {
+      position: relative;
+      width: 340px;
+      height: 460px;
+      transform: rotateY(-28deg) rotateX(4deg);
+      transform-style: preserve-3d;
+      transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    .book-3d:hover .book {
+      transform: rotateY(-18deg) rotateX(2deg);
+    }
+    /* Front Cover */
+    .book-cover {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(160deg, #10122a 0%, #070914 50%, #0a0d1e 100%);
+      border-radius: 4px 16px 16px 4px;
+      border: 1px solid rgba(253,199,0,0.22);
+      transform: translateZ(30px);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 44px 34px;
+      overflow: hidden;
+      box-shadow:
+        10px 16px 50px rgba(0,0,0,0.15),
+        0 0 120px rgba(253,199,0,0.08),
+        0 0 60px rgba(253,199,0,0.04),
+        inset 0 1px 0 rgba(255,255,255,0.05);
+    }
+    /* Top-right gold light reflection on cover */
+    .book-cover::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -20%;
+      width: 70%; height: 70%;
+      background: radial-gradient(circle at center, rgba(253,199,0,0.10), transparent 60%);
+      pointer-events: none;
+    }
+    /* Bottom decorative gold line */
+    .book-cover::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      opacity: 0.6;
+    }
+    .book-cover .book-badge {
+      display: inline-block;
+      font-family: 'Outfit', sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      margin-bottom: 24px;
+      padding: 5px 14px;
+      border: 1px solid rgba(253,199,0,0.25);
+      border-radius: 4px;
+      background: rgba(253,199,0,0.08);
+      align-self: flex-start;
+    }
+    .book-cover .book-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: 80px;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 0.9;
+      margin-bottom: 8px;
+      text-shadow: 0 0 30px rgba(253,199,0,0.3);
+    }
+    .book-cover .book-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #FFFFFF;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    .hero .book-cover .book-number { font-size: 80px; }
+    .hero .book-cover .book-title { font-size: 22px; }
+    .book-cover .book-title .gold { color: var(--gold); }
+    .book-cover .book-desc {
+      font-size: 12px;
+      color: #90A1B9;
+      line-height: 1.5;
+      margin-bottom: 28px;
+    }
+    .book-cover .book-divider {
+      width: 50px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      border-radius: 1px;
+      margin-bottom: 16px;
+      opacity: 0.7;
+    }
+    .book-cover .book-cta-text {
+      font-family: 'Outfit', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      opacity: 0.7;
+    }
+    /* Pages — thicker, more visible */
+    .book-pages {
+      position: absolute;
+      top: 6px;
+      right: -30px;
+      width: 30px;
+      height: calc(100% - 12px);
+      transform: rotateY(90deg);
+      transform-origin: left center;
+      background:
+        repeating-linear-gradient(to right, #f0e8d8 0px, #faf5ea 1px, #e8dfc8 2px, #f5edd5 3px);
+      border-radius: 0 4px 4px 0;
+      box-shadow:
+        4px 0 16px rgba(0,0,0,0.15),
+        1px 0 4px rgba(0,0,0,0.1);
+    }
+    /* Spine — gold, thicker */
+    .book-spine {
+      position: absolute;
+      top: 0; left: -4px;
+      width: 30px; height: 100%;
+      transform: rotateY(-90deg) translateX(-15px);
+      transform-origin: right center;
+      background: linear-gradient(to right, var(--gold-dark), var(--gold), var(--gold-dark));
+      border-radius: 4px 0 0 4px;
+      box-shadow: -3px 0 14px rgba(253,199,0,0.15);
+    }
+    /* Back cover */
+    .book-back {
+      position: absolute;
+      width: 100%; height: 100%;
+      background: #050710;
+      border-radius: 4px 16px 16px 4px;
+      transform: translateZ(-30px);
+      box-shadow: -4px 8px 30px rgba(0,0,0,0.15);
+    }
+    /* Ground shadow — dramatic */
+    .book-shadow {
+      position: absolute;
+      bottom: -25px; left: 50%;
+      transform: translateX(-50%);
+      width: 380px; height: 70px;
+      background: radial-gradient(ellipse, rgba(253,199,0,0.12) 0%, rgba(0,0,0,0.1) 40%, transparent 70%);
+      filter: blur(14px);
+      z-index: 0;
+    }
+    /* Floating gold sparks around book */
+    .book-spark {
+      position: absolute;
+      width: 4px; height: 4px;
+      background: var(--gold);
+      border-radius: 50%;
+      opacity: 0;
+      z-index: 2;
+      box-shadow: 0 0 6px var(--gold), 0 0 12px rgba(253,199,0,0.3);
+      animation: spark-fly 3s ease-in-out infinite;
+    }
+    .book-spark:nth-child(1) { top: 10%; left: -40px; animation-delay: 0s; }
+    .book-spark:nth-child(2) { top: 50%; right: -35px; animation-delay: 0.8s; width: 3px; height: 3px; }
+    .book-spark:nth-child(3) { bottom: 15%; left: -30px; animation-delay: 1.6s; width: 5px; height: 5px; }
+    .book-spark:nth-child(4) { top: 25%; right: -45px; animation-delay: 0.4s; width: 3px; height: 3px; }
+    .book-spark:nth-child(5) { bottom: 35%; right: -25px; animation-delay: 1.2s; width: 4px; height: 4px; }
+    .book-spark:nth-child(6) { top: 70%; left: -35px; animation-delay: 2s; width: 3px; height: 3px; }
+    @keyframes spark-fly {
+      0% { opacity: 0; transform: translateY(0) scale(0.5); }
+      20% { opacity: 1; transform: translateY(-8px) scale(1); }
+      80% { opacity: 0.6; transform: translateY(-20px) scale(0.8); }
+      100% { opacity: 0; transform: translateY(-30px) scale(0.3); }
+    }
+    /* Gold ring pulse around book */
+    .book-ring {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 400px; height: 400px;
+      border: 1px solid rgba(253,199,0,0.15);
+      border-radius: 50%;
+      z-index: 0;
+      animation: ring-expand 4s ease-out infinite;
+    }
+    .book-ring:nth-child(2) { animation-delay: 2s; }
+    @keyframes ring-expand {
+      0% { width: 350px; height: 350px; opacity: 0.5; }
+      100% { width: 700px; height: 700px; opacity: 0; }
+    }
+
+    /* === LOGOS === */
+    .logos-section { padding: 80px 0 90px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .logos-section .container { max-width: 1200px; }
+    .logos-title { text-align: center; font-size: 14px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--gray-300); margin-bottom: 56px; }
+    .logos-row { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; width: 100%; padding: 0 20px; }
+    .logo-client {
+      display: block;
+      height: 110px;
+      width: auto;
+      max-width: 220px;
+      filter: grayscale(100%) brightness(0.4);
+      opacity: 0.55;
+      transition: filter 0.3s, opacity 0.3s;
+      object-fit: contain;
+      flex: 1;
+    }
+    .logo-client:hover { filter: grayscale(0%) brightness(1); opacity: 1; }
+    .logo-client.logo-urus { filter: grayscale(100%) brightness(0.4); height: 130px; max-width: 240px; }
+    .logo-client.logo-urus:hover { filter: grayscale(0%) brightness(1); }
+    .logos-line { display: block; width: 60px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 36px auto 0; border-radius: 1px; }
+
+    /* === URGENCY === */
+    .urgency { padding: 100px 0; position: relative; }
+    .urgency .container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .urgency h2 { font-size: clamp(26px, 3vw, 38px); font-weight: 900; text-transform: uppercase; line-height: 1.1; margin-bottom: 20px; }
+    .urgency h2 .gold { color: var(--gold); }
+    .urgency p { font-size: 15px; color: var(--gray-300); line-height: 1.7; margin-bottom: 20px; font-weight: 400; }
+    .urgency-book { display: flex; justify-content: center; }
+
+    /* === METRICS === */
+    .metrics { padding: 70px 0; position: relative; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .metrics::before { content:''; position: absolute; inset: 0; background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.03) 1px, transparent 1px); background-size: 60px 60px; pointer-events: none; }
+    .metrics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; position: relative; z-index: 2; }
+    .metric { text-align: center; padding: 32px 16px; }
+    .metric-number { font-family: 'Outfit', sans-serif; font-size: clamp(42px, 5vw, 64px); font-weight: 900; color: var(--gold); line-height: 1; margin-bottom: 8px; }
+    .metric-label { font-size: 14px; color: var(--gray-300); font-weight: 400; line-height: 1.4; }
+
+    /* === PROOF === */
+    .proof { padding: 100px 0; }
+    .section-header { text-align: center; margin-bottom: 56px; }
+    .section-tag { font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 14px; }
+    .section-title { font-size: clamp(28px, 3.5vw, 42px); font-weight: 900; text-transform: uppercase; line-height: 1.1; margin-bottom: 12px; }
+    .section-subtitle { font-size: 15px; color: var(--gray-300); font-weight: 400; }
+    .proof-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .proof-card { background: var(--bg-card); border: 1px solid var(--gold-border); border-radius: var(--radius); padding: 32px 24px; transition: transform 0.3s, border-color 0.3s; }
+    .proof-card:hover { transform: translateY(-4px); border-color: rgba(253,199,0,0.3); }
+    .proof-label { font-size: 11px; font-weight: 600; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 16px; }
+    .proof-before-after { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    .proof-before { font-size: 13px; color: var(--gray-400); text-decoration: line-through; font-weight: 400; }
+    .proof-arrow { color: var(--gold); font-size: 14px; }
+    .proof-after { font-family: 'Outfit', sans-serif; font-size: 20px; font-weight: 800; color: var(--white); }
+    .proof-desc { font-size: 13px; color: var(--gray-400); line-height: 1.5; font-weight: 400; }
+    .proof-metric-big { font-family: 'Outfit', sans-serif; font-size: 36px; font-weight: 900; color: var(--gold); margin-bottom: 8px; }
+    .proof-metric-text { font-size: 15px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+    .section-cta { text-align: center; margin-top: 48px; }
+
+    /* === CONTENT SECTION === */
+    .content-section { padding: 100px 0; background: var(--bg-alt); }
+    .content-section .container { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; }
+    .benefits { margin-top: 32px; }
+    .benefit { display: flex; gap: 16px; margin-bottom: 28px; align-items: flex-start; }
+    .benefit-icon { flex-shrink: 0; width: 28px; height: 28px; border: 1.5px solid var(--gold-border); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--gold); font-size: 14px; margin-top: 2px; background: var(--gold-dim); }
+    .benefit-title { font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+    .benefit-desc { font-size: 13px; color: var(--gray-300); line-height: 1.6; font-weight: 400; }
+
+    /* === FINAL CTA === */
+    .final-cta { padding: 120px 0; text-align: center; position: relative; overflow: hidden; }
+    .final-cta::before { content:''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(253,199,0,0.03) 0%, transparent 70%); pointer-events: none; }
+    .final-cta .container { position: relative; z-index: 2; max-width: 640px; }
+    .final-cta h2 { font-size: clamp(28px, 4vw, 46px); font-weight: 900; text-transform: uppercase; line-height: 1.1; margin-bottom: 8px; }
+    .final-cta h3 { font-size: clamp(18px, 2.2vw, 26px); font-weight: 800; color: var(--gold); text-transform: uppercase; margin-bottom: 20px; }
+    .final-cta p { font-size: 15px; color: var(--gray-300); line-height: 1.7; margin-bottom: 36px; font-weight: 400; }
+    .final-cta p strong { color: var(--gray-200); font-weight: 600; }
+    .cta-big { font-size: 18px; padding: 20px 52px; }
+
+    /* === FOOTER === */
+    .footer { padding: 32px 0; border-top: 1px solid var(--border); text-align: center; }
+    .footer p { font-size: 12px; color: var(--gray-500); font-weight: 400; }
+
+    /* === MODAL === */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.4); backdrop-filter: blur(8px); z-index: 1000; align-items: center; justify-content: center; padding: 24px; overflow-y: auto; }
+    .modal-overlay.active { display: flex; }
+    .modal { background: var(--bg-alt); border: 1px solid var(--gold-border); border-radius: 20px; padding: 40px 36px; max-width: 480px; width: 100%; position: relative; margin: auto; }
+    .modal-close { position: absolute; top: 16px; right: 16px; background: none; border: none; color: var(--gray-400); font-size: 20px; cursor: pointer; padding: 4px; line-height: 1; }
+    .modal-close:hover { color: var(--white); }
+    .modal h3 { font-size: 22px; font-weight: 800; margin-bottom: 6px; text-transform: uppercase; }
+    .modal .modal-sub { font-size: 13px; color: var(--gray-300); margin-bottom: 24px; font-weight: 400; }
+    /* Steps indicator */
+    .steps-indicator { display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 24px; }
+    .step-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gray-500); transition: background 0.3s, transform 0.3s; }
+    .step-dot.active { background: var(--gold); transform: scale(1.3); }
+    .step-dot.done { background: var(--gold); opacity: 0.5; }
+    .step-label { font-size: 11px; color: var(--gray-400); font-weight: 500; }
+    /* Form steps */
+    .form-step { display: none; }
+    .form-step.active { display: block; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 12px; color: var(--gray-300); margin-bottom: 5px; font-weight: 500; }
+    .form-group input, .form-group select { width: 100%; padding: 12px 16px; border-radius: 10px; border: 1px solid rgba(0,0,0,0.1); background: rgba(255,255,255,0.7); color: var(--white); font-size: 14px; font-family: 'Inter', sans-serif; font-weight: 400; outline: none; transition: border-color 0.2s; -webkit-appearance: none; appearance: none; }
+    .form-group select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%235a5a5a' stroke-width='2'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; cursor: pointer; }
+    .form-group select option { background: #FAF8F5; color: var(--white); }
+    .form-group input::placeholder { color: var(--gray-500); }
+    .form-group input:focus, .form-group select:focus { border-color: var(--gold-border); }
+    .form-group .optional-tag { font-size: 10px; color: var(--gray-500); font-weight: 400; margin-left: 4px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-submit { width: 100%; margin-top: 8px; }
+    .form-submit:disabled { opacity: 0.8; cursor: wait; }
+    .form-back { display: inline-flex; align-items: center; gap: 6px; background: none; border: 1px solid rgba(0,0,0,0.1); color: var(--gray-300); font-family: 'Inter', sans-serif; font-size: 13px; padding: 10px 20px; border-radius: var(--radius-pill); cursor: pointer; transition: border-color 0.2s, color 0.2s; font-weight: 500; }
+    .form-back:hover { border-color: rgba(0,0,0,0.2); color: var(--white); }
+    .form-actions { display: flex; gap: 10px; margin-top: 12px; }
+    .form-actions .cta { flex: 1; }
+    .spinner { display: inline-block; width: 16px; height: 16px; border: 2px solid rgba(0,0,0,0.2); border-top-color: #000; border-radius: 50%; animation: spin 0.6s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .modal .trust { justify-content: center; margin-top: 16px; }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; gap: 50px; text-align: center; }
+      .hero-text { max-width: 100%; }
+      .pain-list { text-align: left; display: inline-block; }
+      .book-wrapper { order: -1; }
+      .hero .book-3d .book { width: 300px; height: 400px; }
+      .book-3d .book { width: 260px; height: 350px; }
+      .book-cover { padding: 30px 22px; }
+      .book-cover .book-title { font-size: 20px; }
+      .hero .book-cover .book-title { font-size: 24px; }
+      .book-wrapper::before { width: 360px; height: 360px; }
+      .energy-rays { width: 380px; height: 380px; }
+      .energy-ray { height: 150px; }
+      .hero { min-height: auto; }
+      .urgency .container { grid-template-columns: 1fr; text-align: center; }
+      .urgency-book { order: -1; margin-bottom: 20px; }
+      .metrics-grid { grid-template-columns: 1fr; gap: 8px; }
+      .metric { padding: 24px 16px; border-bottom: 1px solid var(--border); }
+      .metric:last-child { border-bottom: none; }
+      .proof-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+      .content-section .container { grid-template-columns: 1fr; text-align: center; }
+      .content-section .book-wrapper { order: -1; margin-bottom: 20px; }
+      .benefits { text-align: left; }
+      .logos-row { gap: 36px; justify-content: center; }
+      .logo-client { height: 75px; max-width: 160px; }
+      .logo-client.logo-urus { height: 90px; max-width: 180px; }
+    }
+    @media (max-width: 480px) {
+      .hero { padding: 50px 0 60px; }
+      .cta { font-size: 14px; padding: 14px 32px; }
+      .cta-big { font-size: 15px; padding: 16px 36px; }
+      .logos-row { gap: 20px; justify-content: center; }
+      .logo-client { height: 55px; max-width: 120px; }
+      .logo-client.logo-urus { height: 65px; max-width: 140px; }
+      .hero .book-3d .book { width: 260px; height: 350px; }
+      .book-3d .book { width: 220px; height: 300px; }
+      .book-cover .book-number { font-size: 50px; }
+      .hero .book-cover .book-number { font-size: 60px; }
+      .book-cover .book-title { font-size: 15px; }
+      .hero .book-cover .book-title { font-size: 18px; }
+      .book-cover { padding: 24px 18px; }
+      .energy-rays { width: 300px; height: 300px; }
+      .energy-ray { height: 120px; }
+      .topbar { font-size: 12px; padding: 10px 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky gold bar -->
+  <div class="topbar" onclick="openModal()">
+    <strong>Descarga Gratis:</strong> 10 Estrategias para Duplicar tus Ventas con IA en 30 D&#237;as
+  </div>
+
+  <!-- SECTION 2 — Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text reveal">
+        <div class="hero-tag">Guía Gratuita para Inmobiliarias</div>
+        <h1>
+          Recupera <span class="gold">+140K&#8364; al Mes</span> y Libera +100 Horas con <span class="gold">IA</span> en 30 D&#237;as
+        </h1>
+        <div class="hero-subtitle">(Para Inmobiliarias y Real Estate)</div>
+        <p class="hero-sub">
+          El sistema exacto que usamos con nuestros clientes para duplicar sus clientes, quitar tareas operativas, recuperar clientes perdidos y generar clientes sin parar.
+        </p>
+        <div class="pain-list">
+          <div class="pain-item">
+            <span class="pain-check">&#10003;</span>
+            <span>Pierdes clientes porque nadie les responde a tiempo</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-check">&#10003;</span>
+            <span>Tu equipo est&#225; ahogado en tareas operativas en vez de vendiendo</span>
+          </div>
+          <div class="pain-item">
+            <span class="pain-check">&#10003;</span>
+            <span>Clientes que se enfr&#237;an porque no hay seguimiento autom&#225;tico</span>
+          </div>
+        </div>
+        <div>
+          <a href="#" class="cta" onclick="openModal(); return false;">
+            Descargar Gratis
+            <span class="cta-sub">(Obt&#233;n gratis lo que nos cost&#243; meses de desarrollo)</span>
+          </a>
+        </div>
+        <div class="trust">&#128274; 100% Privacidad. No hacemos spam.</div>
+      </div>
+      <div class="book-wrapper reveal">
+        <!-- Energy rays behind book -->
+        <div class="energy-rays">
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+          <div class="energy-ray"></div>
+        </div>
+        <!-- Expanding rings -->
+        <div class="book-ring"></div>
+        <div class="book-ring"></div>
+        <!-- Lightning bolts -->
+        <div class="lightning">
+          <svg width="60" height="120" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.8)"/></svg>
+        </div>
+        <div class="lightning">
+          <svg width="50" height="100" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.8)"/></svg>
+        </div>
+        <div class="lightning">
+          <svg width="45" height="90" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.7)"/></svg>
+        </div>
+        <div class="lightning">
+          <svg width="35" height="70" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.7)"/></svg>
+        </div>
+        <div class="book-3d">
+          <div class="book">
+            <div class="book-cover">
+              <div class="book-badge">Gu&#237;a Exclusiva 2026</div>
+              <div class="book-number">10</div>
+              <div class="book-title">
+                Estrategias para <span class="gold">Duplicar tus Ventas</span> en tu Inmobiliaria con IA en 30 D&#237;as
+              </div>
+              <div class="book-divider"></div>
+              <div class="book-cta-text">Descarga tu copia gratis &#8594;</div>
+            </div>
+            <div class="book-pages"></div>
+            <div class="book-spine"></div>
+            <div class="book-back"></div>
+          </div>
+          <div class="book-shadow"></div>
+          <!-- Floating sparks -->
+          <span class="book-spark"></span>
+          <span class="book-spark"></span>
+          <span class="book-spark"></span>
+          <span class="book-spark"></span>
+          <span class="book-spark"></span>
+          <span class="book-spark"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3 — Social Proof (Real logos) -->
+  <section class="logos-section reveal">
+    <div class="container">
+      <p class="logos-title">Empresas que ya conf&#237;an en nosotros</p>
+      <div class="logos-row">
+        <img src="logos/urus.jpg" alt="Urus Capital Group" class="logo-client logo-urus" loading="lazy">
+        <img src="logos/airbnb.webp" alt="Airbnb" class="logo-client" loading="lazy">
+        <img src="logos/inmovilla.png" alt="Inmovilla" class="logo-client" loading="lazy">
+        <img src="logos/statefox.webp" alt="StateFox" class="logo-client" loading="lazy">
+      </div>
+      <span class="logos-line"></span>
+    </div>
+  </section>
+
+  <!-- SECTION 4 — Urgency -->
+  <section class="urgency">
+    <div class="container">
+      <div class="urgency-text reveal">
+        <div class="section-tag">Disponibilidad Limitada</div>
+        <h2>
+          Descarga tu Gu&#237;a Gratis Ahora, <span class="gold">Antes de que la Retiremos</span>
+        </h2>
+        <p>
+          Esta gu&#237;a contiene el sistema exacto que implementamos con nuestros clientes para recuperar +140K&#8364; al mes. No es teor&#237;a: es lo que funciona hoy en inmobiliarias reales en Espa&#241;a.
+        </p>
+        <p>
+          No estar&#225; disponible para siempre. Estamos compartiendo esto por tiempo limitado para que veas el potencial de la IA en tu inmobiliaria.
+        </p>
+        <a href="#" class="cta" onclick="openModal(); return false;">
+          Descargar Gratis Ahora
+          <span class="cta-sub">Antes de que desaparezca</span>
+        </a>
+        <div class="trust">&#128274; 100% Privacidad. No hacemos spam.</div>
+      </div>
+      <div class="urgency-book reveal">
+        <div class="book-wrapper" style="padding:20px 0;">
+          <div class="energy-rays">
+            <div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div>
+            <div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div>
+          </div>
+          <div class="book-ring"></div>
+          <div class="book-ring"></div>
+          <div class="lightning" style="top:-8%;left:-12%;animation-delay:0.5s;">
+            <svg width="55" height="110" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.8)"/></svg>
+          </div>
+          <div class="lightning" style="bottom:0%;right:-14%;animation-delay:2.5s;transform:scaleX(-1);">
+            <svg width="45" height="90" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.7)"/></svg>
+          </div>
+          <div class="lightning" style="top:40%;left:-16%;animation-delay:1.5s;transform:rotate(-15deg);">
+            <svg width="35" height="70" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.7)"/></svg>
+          </div>
+          <div class="book-3d">
+            <div class="book">
+              <div class="book-cover">
+                <div class="book-badge">Gu&#237;a Exclusiva 2026</div>
+                <div class="book-number">10</div>
+                <div class="book-title">
+                  Estrategias para <span class="gold">Duplicar tus Ventas</span> en tu Inmobiliaria con IA en 30 D&#237;as
+                </div>
+                <div class="book-divider"></div>
+                <div class="book-cta-text">Descarga tu copia gratis &#8594;</div>
+              </div>
+              <div class="book-pages"></div>
+              <div class="book-spine"></div>
+              <div class="book-back"></div>
+            </div>
+            <div class="book-shadow"></div>
+            <span class="book-spark"></span><span class="book-spark"></span><span class="book-spark"></span>
+            <span class="book-spark"></span><span class="book-spark"></span><span class="book-spark"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5 — Metrics -->
+  <section class="metrics reveal">
+    <div class="container">
+      <div class="metrics-grid">
+        <div class="metric">
+          <div class="metric-number">+100</div>
+          <div class="metric-label">Horas liberadas<br>a la semana</div>
+        </div>
+        <div class="metric">
+          <div class="metric-number">+140K&#8364;</div>
+          <div class="metric-label">Recuperados al mes<br>por cliente</div>
+        </div>
+        <div class="metric">
+          <div class="metric-number">+50</div>
+          <div class="metric-label">Leads nuevos generados<br>al mes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6 — Proof -->
+  <section class="proof">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag">Resultados Reales</div>
+        <h2 class="section-title">&#191;Funciona?</h2>
+        <p class="section-subtitle">Los n&#250;meros no mienten.</p>
+      </div>
+      <div class="proof-grid">
+        <div class="proof-card reveal">
+          <div class="proof-label">Tiempo de Respuesta</div>
+          <div class="proof-before-after">
+            <span class="proof-before">Minutos / Horas</span>
+            <span class="proof-arrow">&#8594;</span>
+            <span class="proof-after">Inmediato</span>
+          </div>
+          <p class="proof-desc">La IA responde a cada lead en segundos, 24 horas al d&#237;a, 7 d&#237;as a la semana. Sin esperas, sin clientes perdidos.</p>
+        </div>
+        <div class="proof-card reveal">
+          <div class="proof-label">Clientes Recuperados</div>
+          <div class="proof-metric-big">+25</div>
+          <div class="proof-metric-text">Leads recuperados al mes</div>
+          <p class="proof-desc">Seguimiento autom&#225;tico con IA que reactiva clientes que diste por perdidos. Sin que tu equipo mueva un dedo.</p>
+        </div>
+        <div class="proof-card reveal">
+          <div class="proof-label">Captaci&#243;n Nueva</div>
+          <div class="proof-metric-big">+50</div>
+          <div class="proof-metric-text">Leads nuevos por mes</div>
+          <p class="proof-desc">Sistema de captaci&#243;n con IA que genera leads de forma predecible y constante para tu inmobiliaria.</p>
+        </div>
+      </div>
+      <div class="section-cta reveal">
+        <a href="#" class="cta" onclick="openModal(); return false;">
+          Descargar Gratis
+          <span class="cta-sub">(Obt&#233;n gratis lo que nos cost&#243; meses de desarrollo)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 7 — Ebook Content -->
+  <section class="content-section">
+    <div class="container">
+      <div class="content-text reveal">
+        <div class="section-tag">Dentro de la Gu&#237;a</div>
+        <h2 class="section-title" style="text-align:left;">Esto es una Fracci&#243;n de lo que Vas a Descubrir</h2>
+        <div class="benefits">
+          <div class="benefit">
+            <div class="benefit-icon">&#10003;</div>
+            <div>
+              <div class="benefit-title">C&#243;mo Recuperar Clientes Perdidos en Autom&#225;tico</div>
+              <p class="benefit-desc">El sistema de seguimiento con IA que recupera +20 leads al mes sin que tu equipo mueva un dedo.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">&#10003;</div>
+            <div>
+              <div class="benefit-title">Libera a tu Equipo para que Solo Venda</div>
+              <p class="benefit-desc">C&#243;mo eliminar +100 horas semanales de tareas operativas y convertir a tu equipo en una m&#225;quina de cierres.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon">&#10003;</div>
+            <div>
+              <div class="benefit-title">Respuesta Inmediata 24/7 que Cierra M&#225;s</div>
+              <p class="benefit-desc">Por qu&#233; responder en segundos multiplica tus conversiones y c&#243;mo implementarlo con software a medida.</p>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top: 36px;">
+          <a href="#" class="cta" onclick="openModal(); return false;">
+            Descargar Gratis
+            <span class="cta-sub">(Obt&#233;n gratis lo que nos cost&#243; meses de desarrollo)</span>
+          </a>
+        </div>
+      </div>
+      <div class="book-wrapper reveal">
+        <div class="energy-rays">
+          <div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div>
+          <div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div><div class="energy-ray"></div>
+        </div>
+        <div class="book-ring"></div>
+        <div class="book-ring"></div>
+        <div class="lightning" style="top:10%;right:-16%;animation-delay:0.3s;transform:rotate(10deg);">
+          <svg width="50" height="100" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.8)"/></svg>
+        </div>
+        <div class="lightning" style="bottom:15%;left:-10%;animation-delay:1.8s;transform:scaleX(-1) rotate(5deg);">
+          <svg width="40" height="80" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.7)"/></svg>
+        </div>
+        <div class="lightning" style="bottom:40%;right:-12%;animation-delay:3.2s;">
+          <svg width="30" height="60" viewBox="0 0 40 80" fill="none"><path d="M22 0L8 35H18L6 80L40 28H24L38 0H22Z" fill="rgba(253,199,0,0.6)"/></svg>
+        </div>
+        <div class="book-3d">
+          <div class="book">
+            <div class="book-cover">
+              <div class="book-badge">Gu&#237;a Exclusiva 2026</div>
+              <div class="book-number">10</div>
+              <div class="book-title">
+                Estrategias para <span class="gold">Duplicar tus Ventas</span> en tu Inmobiliaria con IA en 30 D&#237;as
+              </div>
+              <div class="book-divider"></div>
+              <div class="book-cta-text">Descarga tu copia gratis &#8594;</div>
+            </div>
+            <div class="book-pages"></div>
+            <div class="book-spine"></div>
+            <div class="book-back"></div>
+          </div>
+          <div class="book-shadow"></div>
+          <span class="book-spark"></span><span class="book-spark"></span><span class="book-spark"></span>
+          <span class="book-spark"></span><span class="book-spark"></span><span class="book-spark"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 8 — Final CTA -->
+  <section class="final-cta">
+    <div class="container reveal">
+      <div class="section-tag">&#218;ltimo Paso</div>
+      <h2>&#191;Sigues Leyendo?</h2>
+      <h3>Entonces ya es hora de descargar la gu&#237;a</h3>
+      <p>
+        Cada d&#237;a sin IA es un d&#237;a que pierdes clientes, tiempo y dinero.
+        <strong>Esta gu&#237;a es gratis. El costo de no leerla no lo es.</strong>
+      </p>
+      <a href="#" class="cta cta-big" onclick="openModal(); return false;">
+        Descargar Gratis Ahora
+        <span class="cta-sub">(Tu inmobiliaria te lo va a agradecer)</span>
+      </a>
+      <div class="trust" style="justify-content:center; margin-top: 16px;">&#128274; 100% Privacidad. No hacemos spam.</div>
+    </div>
+  </section>
+
+  <!-- SECTION 9 — Footer (clean, no brand) -->
+  <footer class="footer">
+    <div class="container">
+      <p>&#169; 2026 Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Lead Scoring Modal -->
+  <div class="modal-overlay" id="emailModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h3>Descarga la <span style="color: var(--gold);">Gu&#237;a Gratis</span></h3>
+      <p class="modal-sub">Completa tus datos y recibir&#225;s la gu&#237;a directamente en tu email.</p>
+
+      <!-- Steps indicator -->
+      <div class="steps-indicator">
+        <div class="step-dot active" id="dot1"></div>
+        <div class="step-dot" id="dot2"></div>
+        <span class="step-label" id="stepLabel">Paso 1 de 2</span>
+      </div>
+
+      <form id="leadForm" onsubmit="handleSubmit(event)" novalidate>
+        <!-- STEP 1: Basic Info -->
+        <div class="form-step active" id="step1">
+          <div class="form-group">
+            <label for="f_name">Nombre completo *</label>
+            <input type="text" id="f_name" name="name" placeholder="Ej: Mar&#237;a Garc&#237;a" required>
+          </div>
+          <div class="form-group">
+            <label for="f_email">Email profesional *</label>
+            <input type="email" id="f_email" name="email" placeholder="Ej: maria@tuinmobiliaria.es" required>
+          </div>
+          <div class="form-group">
+            <label for="f_company">Nombre de tu empresa *</label>
+            <input type="text" id="f_company" name="company" placeholder="Ej: Inmobiliaria Sol" required>
+          </div>
+          <button type="button" class="cta form-submit" onclick="nextStep()">
+            Siguiente
+            <span class="cta-sub">Solo un paso m&#225;s</span>
+          </button>
+        </div>
+
+        <!-- STEP 2: Qualification -->
+        <div class="form-step" id="step2">
+          <div class="form-group">
+            <label for="f_cargo">Tu cargo en la empresa</label>
+            <select id="f_cargo" name="cargo" required>
+              <option value="" disabled selected>Selecciona tu cargo</option>
+              <option value="CEO / Fundador / Due&#241;o">CEO / Fundador / Due&#241;o</option>
+              <option value="Director / C-Level / VP">Director / C-Level / VP</option>
+              <option value="Gerente / Manager">Gerente / Manager</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f_facturacion">Facturaci&#243;n anual aprox.</label>
+              <select id="f_facturacion" name="facturacion" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="< &#8364;100K">&lt; &#8364;100K</option>
+                <option value="&#8364;100K &#8211; &#8364;500K">&#8364;100K &#8211; &#8364;500K</option>
+                <option value="&#8364;500K &#8211; &#8364;2M">&#8364;500K &#8211; &#8364;2M</option>
+                <option value="> &#8364;2M">&gt; &#8364;2M</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f_empleados">N&#186; de empleados</label>
+              <select id="f_empleados" name="empleados" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="1&#8211;5">1&#8211;5</option>
+                <option value="6&#8211;20">6&#8211;20</option>
+                <option value="21&#8211;50">21&#8211;50</option>
+                <option value="50+">50+</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f_crm">&#191;Us&#225;is CRM actualmente?</label>
+              <select id="f_crm" name="usa_crm" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="S&#237;">S&#237;</option>
+                <option value="No">No</option>
+                <option value="No s&#233;">No s&#233;</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="f_presupuesto">Presupuesto IA/mes</label>
+              <select id="f_presupuesto" name="presupuesto_ia" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option value="Nada / No tenemos">Nada</option>
+                <option value="< &#8364;1K">&lt; &#8364;1K</option>
+                <option value="&#8364;1K &#8211; &#8364;5K">&#8364;1K &#8211; &#8364;5K</option>
+                <option value="> &#8364;5K">&gt; &#8364;5K</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="f_phone">Tel&#233;fono <span class="optional-tag">(opcional)</span></label>
+            <input type="tel" id="f_phone" name="phone" placeholder="Ej: +34 600 000 000">
+          </div>
+          <div class="form-actions">
+            <button type="button" class="form-back" onclick="prevStep()">&#8592; Atr&#225;s</button>
+            <button type="submit" class="cta form-submit" id="submitBtn">
+              Enviar y Descargar
+              <span class="cta-sub">Recibir&#225;s la gu&#237;a en tu email</span>
+            </button>
+          </div>
+        </div>
+      </form>
+      <div class="trust" style="justify-content:center;">&#128274; 100% Privacidad. No hacemos spam.</div>
+    </div>
+  </div>
+
+  <script>
+    // Reveal animations
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+    }, { threshold: 0.15 });
+    reveals.forEach(el => observer.observe(el));
+
+    // Modal
+    function openModal() {
+      document.getElementById('emailModal').classList.add('active');
+      document.body.style.overflow = 'hidden';
+      // Reset to step 1
+      showStep(1);
+    }
+    function closeModal() {
+      document.getElementById('emailModal').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('emailModal').addEventListener('click', function(e) { if (e.target === this) closeModal(); });
+
+    // Multi-step form
+    function showStep(n) {
+      document.getElementById('step1').classList.toggle('active', n === 1);
+      document.getElementById('step2').classList.toggle('active', n === 2);
+      document.getElementById('dot1').className = n === 1 ? 'step-dot active' : 'step-dot done';
+      document.getElementById('dot2').className = n === 2 ? 'step-dot active' : 'step-dot';
+      document.getElementById('stepLabel').textContent = 'Paso ' + n + ' de 2';
+    }
+
+    function nextStep() {
+      var form = document.getElementById('leadForm');
+      var name = form.name.value.trim();
+      var email = form.email.value.trim();
+      var company = form.company.value.trim();
+      if (!name || !email || !company) {
+        // Highlight empty fields
+        if (!name) form.name.focus();
+        else if (!email) form.email.focus();
+        else form.company.focus();
+        return;
+      }
+      // Basic email validation
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        form.email.focus();
+        return;
+      }
+      showStep(2);
+    }
+
+    function prevStep() { showStep(1); }
+
+    // Lead scoring
+    function calculateScore(data) {
+      var score = 0;
+
+      // 1. Email domain (+5 corporate)
+      var genericDomains = ['gmail.com','hotmail.com','yahoo.com','outlook.com','live.com','icloud.com','protonmail.com'];
+      var emailDomain = data.email.split('@')[1];
+      if (emailDomain && genericDomains.indexOf(emailDomain.toLowerCase()) === -1) score += 5;
+
+      // 2. Facturacion
+      var facMap = {'< \u20AC100K':0, '\u20AC100K \u2013 \u20AC500K':5, '\u20AC500K \u2013 \u20AC2M':10, '> \u20AC2M':15};
+      score += (facMap[data.facturacion] || 0);
+
+      // 3. Empleados
+      var empMap = {'1\u20135':0, '6\u201320':5, '21\u201350':10, '50+':15};
+      score += (empMap[data.empleados] || 0);
+
+      // 4. CRM
+      var crmMap = {'S\u00ed':10, 'No':5, 'No s\u00e9':0};
+      score += (crmMap[data.usa_crm] || 0);
+
+      // 5. Presupuesto IA
+      var preMap = {'Nada / No tenemos':0, '< \u20AC1K':5, '\u20AC1K \u2013 \u20AC5K':10, '> \u20AC5K':15};
+      score += (preMap[data.presupuesto_ia] || 0);
+
+      // 6. Cargo
+      var carMap = {'CEO / Fundador / Due\u00f1o':15, 'Director / C-Level / VP':10, 'Gerente / Manager':5, 'Otro':0};
+      score += (carMap[data.cargo] || 0);
+
+      // 7. Phone
+      if (data.phone && data.phone.trim().length > 0) score += 5;
+
+      return score;
+    }
+
+    function getSemaforo(score) {
+      if (score >= 35) return 'verde';
+      if (score >= 15) return 'amarillo';
+      return 'rojo';
+    }
+
+    // Submit
+    async function handleSubmit(e) {
+      e.preventDefault();
+      var form = e.target;
+      var btn = document.getElementById('submitBtn');
+      var originalHTML = btn.innerHTML;
+
+      // Validate step 2 selects
+      var cargo = form.cargo.value;
+      var facturacion = form.facturacion.value;
+      var empleados = form.empleados.value;
+      var usaCrm = form.usa_crm.value;
+      var presupuesto = form.presupuesto_ia.value;
+      if (!cargo || !facturacion || !empleados || !usaCrm || !presupuesto) {
+        // Find first empty and focus
+        if (!cargo) form.cargo.focus();
+        else if (!facturacion) form.facturacion.focus();
+        else if (!empleados) form.empleados.focus();
+        else if (!usaCrm) form.usa_crm.focus();
+        else form.presupuesto_ia.focus();
+        return;
+      }
+
+      btn.disabled = true;
+      btn.innerHTML = '<span style="display:inline-flex;align-items:center;gap:8px;">Enviando<span class="spinner"></span></span>';
+
+      var data = {
+        name: form.name.value.trim(),
+        email: form.email.value.trim(),
+        phone: form.phone.value.trim(),
+        company: form.company.value.trim(),
+        facturacion: facturacion,
+        empleados: empleados,
+        usa_crm: usaCrm,
+        presupuesto_ia: presupuesto,
+        cargo: cargo
+      };
+
+      var score = calculateScore(data);
+      var semaforo = getSemaforo(score);
+      data.lead_score = score;
+      data.semaforo = semaforo;
+
+      try {
+        await fetch('https://services.leadconnectorhq.com/hooks/YRurd7mS2SyRHJEu3jZx/webhook-trigger/77a7b136-e986-4a92-a810-882abbf863cf', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(data),
+          mode: 'no-cors'
+        });
+
+        btn.innerHTML = '<span style="display:inline-flex;align-items:center;gap:8px;">&#10003; Enviado</span>';
+        btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+
+        setTimeout(function() {
+          if (semaforo === 'verde') {
+            window.location.href = '/thank-you-sql.html';
+          } else {
+            window.location.href = '/thank-you-mql.html';
+          }
+        }, 1200);
+
+      } catch (err) {
+        btn.innerHTML = 'Error \u2014 Int\u00e9ntalo de nuevo';
+        btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
+        btn.disabled = false;
+        setTimeout(function() {
+          btn.innerHTML = originalHTML;
+          btn.style.background = '';
+        }, 3000);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gracias - Agenda tu Diagn&#243;stico IA Gratuito</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --bg: #FAF8F5;
+      --bg-alt: #F3F0EB;
+      --gold: #FDC700;
+      --gold-dark: #EBB100;
+      --gold-dim: rgba(253, 199, 0, 0.1);
+      --gold-border: rgba(253, 199, 0, 0.25);
+      --white: #1a1a1a;
+      --gray-200: #3a3a3a;
+      --gray-300: #5a5a5a;
+      --gray-400: #7a7a7a;
+      --gray-500: #b0b0b0;
+      --radius: 14px;
+      --radius-pill: 60px;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, #FAF8F5 0%, #F5F2ED 50%, #F0EDE6 100%);
+      color: var(--white);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+    }
+    h1, h2, h3 { font-family: 'Outfit', sans-serif; letter-spacing: -0.02em; }
+
+    /* ── Full-screen 2-column layout ── */
+    .page {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+    }
+
+    /* ── LEFT: Info panel ── */
+    .info-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 48px 56px;
+      border-right: 1px solid var(--gold-border);
+    }
+
+    .success-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .success-icon {
+      width: 56px; height: 56px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+      box-shadow: 0 6px 30px rgba(253,199,0,0.2);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 10px; font-weight: 600;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      padding: 4px 12px;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-pill);
+      background: var(--gold-dim);
+    }
+
+    h1 {
+      font-size: clamp(26px, 3vw, 40px);
+      font-weight: 900;
+      text-transform: uppercase;
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+    h1 .gold { color: var(--gold); }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--gray-300);
+      line-height: 1.7;
+      margin-bottom: 32px;
+    }
+
+    .card {
+      background: var(--bg-alt);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+    .card h3 {
+      font-size: 15px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      color: var(--gold);
+    }
+    .card-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      margin-bottom: 10px;
+      font-size: 13px; color: var(--gray-200); line-height: 1.5;
+    }
+    .card-item:last-child { margin-bottom: 0; }
+    .card-check { color: var(--gold); font-size: 13px; flex-shrink: 0; margin-top: 1px; }
+
+    .email-note {
+      font-size: 13px;
+      color: var(--gray-400);
+    }
+    .email-note strong { color: var(--gray-300); }
+
+    .footer-link {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--gray-500);
+    }
+    .footer-link a { color: var(--gray-400); text-decoration: underline; }
+
+    /* ── RIGHT: Calendly panel ── */
+    .calendly-panel {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    .calendly-header {
+      padding: 24px 32px 16px;
+      text-align: center;
+    }
+    .calendly-header h2 {
+      font-size: clamp(18px, 2vw, 26px);
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--white);
+    }
+    .calendly-header h2 .gold { color: var(--gold); }
+    .calendly-header p {
+      font-size: 13px;
+      color: var(--gray-300);
+      margin-top: 6px;
+    }
+    .calendly-inline-widget {
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* ── Arrow indicator ── */
+    .arrow-indicator {
+      display: none;
+    }
+
+    /* ── Mobile: stack vertically ── */
+    @media (max-width: 960px) {
+      .page {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+      .info-panel {
+        padding: 36px 24px 32px;
+        border-right: none;
+        border-bottom: 1px solid var(--gold-border);
+      }
+      .calendly-panel {
+        min-height: 720px;
+      }
+      .calendly-header {
+        padding: 20px 24px 12px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .info-panel { padding: 28px 18px 24px; }
+      .card { padding: 20px 16px; }
+      h1 { font-size: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- LEFT: Info -->
+    <div class="info-panel">
+      <div class="success-row">
+        <div class="success-icon">&#10003;</div>
+        <div class="tag">Gu&#237;a Enviada</div>
+      </div>
+
+      <h1>Agenda tu <span class="gold">Diagn&#243;stico IA</span> Gratuito</h1>
+      <p class="subtitle">
+        Hemos analizado tu empresa y creemos que podemos ayudarte a implementar IA de forma inmediata.
+        La gu&#237;a ya va camino a tu email, pero queremos darte algo m&#225;s.
+      </p>
+
+      <div class="card">
+        <h3>&#191;Qu&#233; incluye el Diagn&#243;stico IA Gratuito?</h3>
+        <div class="card-item">
+          <span class="card-check">&#10003;</span>
+          <span>An&#225;lisis personalizado de tu inmobiliaria y sus procesos actuales</span>
+        </div>
+        <div class="card-item">
+          <span class="card-check">&#10003;</span>
+          <span>Identificaci&#243;n de las 3 &#225;reas donde la IA tendr&#237;a mayor impacto en tu facturaci&#243;n</span>
+        </div>
+        <div class="card-item">
+          <span class="card-check">&#10003;</span>
+          <span>Hoja de ruta con los pr&#243;ximos pasos concretos para automatizar</span>
+        </div>
+        <div class="card-item">
+          <span class="card-check">&#10003;</span>
+          <span>Estimaci&#243;n del ROI que podr&#237;as obtener en los primeros 90 d&#237;as</span>
+        </div>
+      </div>
+
+      <p class="email-note">
+        &#128233; <strong>Revisa tu bandeja de entrada</strong> la gu&#237;a ya est&#225; en camino.
+        Si no la ves, revisa tu carpeta de spam.
+      </p>
+
+      <p class="footer-link">
+        <a href="/">&#8592; Volver a la p&#225;gina principal</a>
+      </p>
+    </div>
+
+    <!-- RIGHT: Calendly -->
+    <div class="calendly-panel">
+      <div class="calendly-header">
+        <h2>Tu perfil encaja <span class="gold">perfectamente</span>, Agenda!</h2>
+        <p>30 min &#8226; Sin compromiso &#8226; 100% personalizado</p>
+      </div>
+      <!-- Calendly inline widget begin -->
+      <div class="calendly-inline-widget" data-url="https://calendly.com/juancaqga/30-minute-with-agentpilot?background_color=FAF8F5&text_color=1a1a1a&primary_color=EBB100" style="min-width:320px;height:700px;"></div>
+      <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+      <!-- Calendly inline widget end -->
+    </div>
+  </div>
+</body>
+</html>
