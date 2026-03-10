@@ -1105,10 +1105,11 @@
       data.semaforo = semaforo;
 
       try {
+        var formBody = new URLSearchParams(data).toString();
         await fetch('https://services.leadconnectorhq.com/hooks/YRurd7mS2SyRHJEu3jZx/webhook-trigger/77a7b136-e986-4a92-a810-882abbf863cf', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data),
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: formBody,
           mode: 'no-cors'
         });
 
